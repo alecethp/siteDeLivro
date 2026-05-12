@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Livros</title>
+
+  <!-- Bootstrap -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <script src="js/bootstrap.min.js"></script>
+
+  <style>
+
+    h2 {
+      color: rgb(255, 255, 255);
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+    }
+
+    body {
+      background-color: rgba(75, 71, 71, 0.788);
+      font-family: 'Poppins',sans-serif;
+
+    }
+
+    .img_novidades {
+      width: 70%;
+      max-width: 250px;
+      height: 250px;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    .img_novidades2 {
+      width: 40%;
+      max-width: 250px;
+      height: 300px;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+
+
+
+    .carousel-item img {
+      height: 550px;
+      object-fit: cover;
+    }
+
+    @media (max-width: 768px) {
+
+    .img_novidades {
+      max-width: 180px;
+      height: 180px;
+    }
+    }
+
+
+  </style>
+
+</head>
+
+<body>
+
+      <!-- MENU -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">
+      <img src="imagens/logo1.png" height="100" width="180" alt="Logo">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <ul class="navbar-nav">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#Novidades">Novidades</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#terror">Livros de Terror</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#mangas">Mangás</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#localizacao">Localização</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contatos">Contatos</a>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+      <!-- CARROSSEL -->
+<div id="carouselExampleIndicators" class="carousel slide">
+
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="imagens/banner1.jpg" class="d-block w-100" alt="Livros">
+    </div>
+
+    <div class="carousel-item">
+      <img src="imagens/banner2.jpg" class="d-block w-100" alt="Mangás">
+    </div>
+
+    <div class="carousel-item">
+      <img src="imagens/banner3.jpg" class="d-block w-100" alt="Banner">
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+     <!-- NOVIDADES -->
+<section id="Novidades" class="container">
+
+  <p class="fs-1 text-center mt-5"> <h2> Novidades </h2></p>
+
+  <div class="row text-center mt-5">
+
+     <!-- IT -->
+    <div class="col-md-3 col-sm-6 text-center">
+      <img src="imagens/Livro-it.jpg" alt="Livro It" class="img_novidades">
+      <p><strong>A Coisa - Stephen King</strong></p>
+      <p>R$ 80</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+    <!-- Homem de Giz -->
+    <div class="col-md-3 col-sm-6 mb-4">
+      <img src="imagens/Livro-o.jpg" alt="Livro do O homem de Giz" class="img_novidades">
+      <p><strong>O Homem de Giz - C.J. T</strong></p>
+      <p>R$ 50</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+     <!-- Jujutsu -->
+    <div class="col-md-3 col-sm-6 mb-4">
+      <img src="imagens/manga1.jpg" alt="Jujutsu Kaisen" class="img_novidades">
+      <p><strong>Jujutsu Kaisen - Gege Akutami</strong></p>
+      <p>R$ 40</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+     <!-- Demon Slayer -->
+    <div class="col-md-3 col-sm-6 mb-4">
+      <img src="imagens/manga2.jpg" alt="Demon Slayer" class="img_novidades">
+      <p><strong>Demon Slayer - Koyoharu G.</strong></p>
+      <p>R$ 35</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+  </div>
+
+</section>
+
+     <!-- TERROR -->
+    <section id="terror" class="container">
+
+  <p class="fs-1 text-center mt-5"> <h2> Seção Terror </h2></p>
+
+  <div class="row text-center mt-5">
+
+     <!-- Frankstein -->
+    <div class="col-md-3 col-sm-6 text-center">
+      <img src="imagens/Livro-frank.jpg" alt="Livro do Frankstein" class="img_novidades">
+      <p><strong>Frankstein - Mary Shelley</strong></p>
+      <p>R$ 60</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+    <!-- FNAF -->
+    <div class="col-md-3 col-sm-6 mb-4">
+      <img src="imagens/Livro-fnaf.jpg" alt="Livro de FNAF" class="img_novidades">
+      <p><strong>Olhos Prateados - Scott C.</strong></p>
+      <p>R$ 50</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+     <!-- Giz -->
+    <div class="col-md-3 col-sm-6 mb-4">
+      <img src="imagens/Livro-o.jpg" alt="O Homem de Giz" class="img_novidades">
+      <p><strong>O Homem de Giz</strong></p>
+      <p>R$ 50</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+    <!-- IT -->
+    <div class="col-md-3 col-sm-6 text-center">
+      <img src="imagens/Livro-it.jpg" alt="Livro It" class="img_novidades">
+      <p><strong>A Coisa - Stephen King</strong></p>
+      <p>R$ 80</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+  </div>
+
+</section>
+
+     <!-- Mangás -->
+<section id="mangas" class="container">
+
+  <p class="fs-1 text-center mt-5"><h2>Mangás</h2></p>
+
+  <div class="row text-center mt-5">
+
+    <!-- One Piece -->
+    <div class="col-md-6 mb-4">
+      <img src="imagens/manga3.jpg" alt="Mangá de One Piece volume 106" class="img_novidades2">
+      <p><strong>One Piece 106 - Oda</strong></p>
+      <p>R$ 55</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+    <div class="col-md-6 mb-4">
+      <img src="imagens/manga4.jpg" alt="Mangá de Death Note volume 1" class="img_novidades2">
+      <p><strong>Death Note 1 - Tsugumi  O.</strong></p>
+      <p> R$ 40</p>
+      <a href="#" class="btn btn-primary">Comprar</a>
+    </div>
+
+  </div>
+
+</section>
+
+     <!-- LOCALIZAÇÃO -->
+<section id="localizacao" class="container mt-5">
+
+  <p class="fs-1 text-center mt-5"><h2>Localização</h2></p>
+
+  <div class="row text-center">
+
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d923087.7450006624!2d51.58400005!3d25.3441055"
+      width="100%"
+      height="450"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+
+  </div>
+
+</section>
+
+     <!-- CONTATOS -->
+<section id="contatos" class="container mt-5">
+
+  <p class="fs-1 text-center mt-5"><h2>Contato</h2></p>
+
+  <div class="row text-center">
+
+    <div class="mb-3">
+
+      <label class="form-label">Informe seu email</label>
+
+      <input type="email" class="form-control" placeholder="nome@exemplo.com">
+
+    </div>
+
+    <div class="mb-3">
+
+      <label class="form-label">Digite sua mensagem</label>
+
+      <textarea class="form-control" rows="3"></textarea>
+
+    </div>
+
+  </div>
+
+</section>
+
+     <!-- FOOTER -->
+<footer class="container-fluid bg-dark py-3 mt-5">
+
+  <p class="text-center text-white">
+    Desenvolvido por: Alec Emannuel
+  </p>
+
+</footer>
+
+</body>
+</html>
